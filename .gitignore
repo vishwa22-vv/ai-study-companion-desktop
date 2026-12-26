@@ -1,0 +1,22 @@
+# Environment variables & API keys
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+
+# Local SQLite database & student uploads
+*.db
+uploads/pdfs/*
+uploads/docs/*
+uploads/images/*
+!uploads/**/.gitkeep
+
+# IDE settings
+.vscode/
+.idea/
